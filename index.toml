@@ -569,11 +569,6 @@ hash = "8913bb244d45ff085d444bd9c0ea236ffb3414a608554766140a208ac973a5a6"
 metafile = true
 
 [[files]]
-file = "mods/createloconautics.pw.toml"
-hash = "16637e57dc2af246ba3a1ff1c2142639aa024cda15ff6f3c12fee2adf7fee679"
-metafile = true
-
-[[files]]
 file = "mods/createnuclear.pw.toml"
 hash = "8dcf61121613977f608e8cb6c961fba0866721efe44423faec08abda8b2a20f9"
 metafile = true
@@ -776,6 +771,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
+metafile = true
+
+[[files]]
+file = "mods/loconautics.pw.toml"
+hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
 metafile = true
 
 [[files]]
