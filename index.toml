@@ -595,7 +595,7 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "b5f93c7de7f0b296533f51c53536c5258a8896c4e30f0fc1bdc3c51fa3b60cb5"
+hash = "c53446d2b4ddd6b0f64cc13acbcfb0dcd2029cfcdcb296290c6f847d7bc9c51b"
 metafile = true
 
 [[files]]
