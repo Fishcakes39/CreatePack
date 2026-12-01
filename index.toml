@@ -360,7 +360,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-connected.pw.toml"
-hash = "3b1b6163af92aa709dbc1800f76654db759a6ae590a6dd1858509138e1a70d6c"
+hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
 metafile = true
 
 [[files]]
@@ -410,7 +410,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-extra-gauges.pw.toml"
-hash = "80303b4d6acd243e1796b5debec43f53ee8b84b2bc84c4afe2af678680fd9cfe"
+hash = "07503cb44dd4fc81ce2a39db9abd328b3cdf27822f5e388f4e78e9558e30eeff"
 metafile = true
 
 [[files]]
@@ -500,7 +500,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "df11e99922d21336ecfbb0c8ffb6ed942c2f73e32658b39afd1c4edf6b5d0ab3"
+hash = "c9db75c586dfb3a8031b35ac2862be0af2d86b4df28f3af216a85b82cfb48ac2"
 metafile = true
 
 [[files]]
@@ -566,6 +566,11 @@ metafile = true
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "8913bb244d45ff085d444bd9c0ea236ffb3414a608554766140a208ac973a5a6"
+metafile = true
+
+[[files]]
+file = "mods/createloconautics.pw.toml"
+hash = "16637e57dc2af246ba3a1ff1c2142639aa024cda15ff6f3c12fee2adf7fee679"
 metafile = true
 
 [[files]]
@@ -680,7 +685,7 @@ metafile = true
 
 [[files]]
 file = "mods/idas.pw.toml"
-hash = "f7a2068496599ff123dc33f4b65685c9bdf984bb03fd043a9af7e1c6660af71a"
+hash = "d6db79e687f35858e38456b2f8fe5a11ad2201ba9467a647637ab4ffd1cc0af4"
 metafile = true
 
 [[files]]
@@ -690,12 +695,12 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-api.pw.toml"
-hash = "9848decdf473b051abd7659db09bf470757e506bca5055d96d3973cfd43af260"
+hash = "ad86b38e2fd005c6204e1bc60f561142d384cac7ff73c7fa400e3cb317a0f988"
 metafile = true
 
 [[files]]
 file = "mods/integrated-stronghold.pw.toml"
-hash = "393599b201dad57245cba41db57262dd43b2ddcecc2ef8ea8ee09ddb28a926c0"
+hash = "c08d50eaf5386fffeed1a74db9543728d48e685fd8eb6f4f5e5c756fa13a08c9"
 metafile = true
 
 [[files]]
@@ -945,17 +950,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "6e4c5fb1ca897711ace004954446cabae0a1b84d228202d46092e5b6f59a3315"
+hash = "cf7a1bb528489487000e6c4af0cbd53aceea6435dbdfae2bc6521f7832ba789a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
-hash = "0ef48baddd8f67f923ed3e82beca19f583d85f171fd6c7fd8e42ac822c85a7ce"
+hash = "b51b32cc38b8cd8b4ac93c849f66d271f65d897b41226ee9943fe2f0a6ed7104"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "91987e941f5545bc14854e8f44d8cff78486a272ca5822275a5424b23d14f679"
+hash = "3143c5adfc89f500f07cb3dd586ff3fb864b922897beaf492d1fd2f504d9e285"
 metafile = true
 
 [[files]]
@@ -1015,7 +1020,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista.pw.toml"
-hash = "54d6d063d27e6db2bdea0eb4411d0a8ce0ee59f1f9b04350034edd3d5e105502"
+hash = "d57b36761ef46a2a0646820f8ee3bda0f235e76e21f3a889435eb02f56f6bc6a"
 metafile = true
 
 [[files]]
