@@ -1,0 +1,13 @@
+name = "Create: Santa Logistics"
+filename = "santa_logistics-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d1fa5416b36e3bac5e4ed1b799940fd3e8d61ffe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9956426
+project-id = 1411439

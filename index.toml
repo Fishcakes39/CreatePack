@@ -114,6 +114,11 @@ hash = "1b05fef3e281c8c9bdaa86a4e1b21ced7b363424df48c34a9494ec723c618d1f"
 metafile = true
 
 [[files]]
+file = "mods/bclib-neoforge.pw.toml"
+hash = "1d6610c40f26240ba7d78debbd9352f497dc1f6c6a0e6ac1f0df95ed943a445f"
+metafile = true
+
+[[files]]
 file = "mods/bellsandwhistles.pw.toml"
 hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
 metafile = true
@@ -126,6 +131,16 @@ metafile = true
 [[files]]
 file = "mods/better-combat-by-daedelus.pw.toml"
 hash = "f75f946469a16f1640622c2bdecbd8a6dafa0876bf7f1000332abd1328e15ef5"
+metafile = true
+
+[[files]]
+file = "mods/better-end-cities-better-end.pw.toml"
+hash = "c69e82907697da4787e1fe03fc1ec35f75bdbb451c7453fe0b267da3706a3949"
+metafile = true
+
+[[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "4237401ed9eb9c3e44cd056664e784cf2c35f238ff65cd8796f3ded6bafb0ed8"
 metafile = true
 
 [[files]]
@@ -699,6 +714,11 @@ hash = "c08d50eaf5386fffeed1a74db9543728d48e685fd8eb6f4f5e5c756fa13a08c9"
 metafile = true
 
 [[files]]
+file = "mods/integrated-villages.pw.toml"
+hash = "96e2aa2b41092f3f26296f4d7d75845edaa80ba6bf66f37892ae99940df73007"
+metafile = true
+
+[[files]]
 file = "mods/iris-bonk.pw.toml"
 hash = "6ca0f171729257927a92fb0baefe33f82068e6dc8f1700a9391cbf763a911540"
 metafile = true
@@ -904,6 +924,11 @@ hash = "f2c81cf494b7b6c1063563d7377224cf64b29e0b86bcf87bcf4da8eb79b9c800"
 metafile = true
 
 [[files]]
+file = "mods/santa-logistics.pw.toml"
+hash = "0b1ea1005f19b9fb8199cc54a9bda7dc18d2f093c7353fb30255638f4f90f406"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "b210b54498abff891f524a0ce32b7b81bfc88043604065bd4ece9e71c36427f4"
 metafile = true
@@ -1026,6 +1051,16 @@ metafile = true
 [[files]]
 file = "mods/worldedit.pw.toml"
 hash = "f2dfce29433a6b2a3349db5f4913f4077c74d2e7982c8c4ec51fac5ab09d21ad"
+metafile = true
+
+[[files]]
+file = "mods/worldweaver-neoforge.pw.toml"
+hash = "27c608851c1f6dabef7ad809aa1479a6997c8eb73470861059052420356b4764"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib-neoforge.pw.toml"
+hash = "4ed8b7ea5960bc069dcb18e320bad31b01fa8e36f1d96216dc1dd92ea77fa3b1"
 metafile = true
 
 [[files]]
