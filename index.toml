@@ -780,7 +780,7 @@ metafile = true
 
 [[files]]
 file = "mods/let-it-walk.pw.toml"
-hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
+hash = "70a0eb5a18960b563c4dd96c9f6f1571c545065838bc0cae0caf933bdd1967e3"
 metafile = true
 
 [[files]]
@@ -970,12 +970,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "7abbd821576ea4f53d1eb07ecb3c75d8b28391b972981ba6e9c7967cb6d80f00"
+hash = "ebff4934cc1da6a0c75492c385ba5203b5dcaf94a1707259b401d51e7e3aee0a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "cf7a1bb528489487000e6c4af0cbd53aceea6435dbdfae2bc6521f7832ba789a"
+hash = "99adff379cd30d5724e579d1af61106d31aaff45850790a9560614ed82e1af0a"
 metafile = true
 
 [[files]]
@@ -985,7 +985,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "3143c5adfc89f500f07cb3dd586ff3fb864b922897beaf492d1fd2f504d9e285"
+hash = "4ffd4d10feb21ef15ebb0929baaa5a56a34f0bfad2c4e2660dbd84a76f332d31"
 metafile = true
 
 [[files]]
@@ -1045,7 +1045,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista.pw.toml"
-hash = "d57b36761ef46a2a0646820f8ee3bda0f235e76e21f3a889435eb02f56f6bc6a"
+hash = "8c080aa8007d23436d8624281485b5d9bfd82076e4eb6ce5b800f031288fee06"
 metafile = true
 
 [[files]]
