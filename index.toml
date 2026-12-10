@@ -24,6 +24,11 @@ hash = "491974dc6adba0e893fb755f55dfe833a1076ba49fdf9e4f92b8b9fa069ce9b5"
 metafile = true
 
 [[files]]
+file = "mods/ae2-sable-wireless-fix.pw.toml"
+hash = "5d83c7434821ad58754a05d5c1e1e1c63ba559021c54b6c7ffbb5fa731b54c65"
+metafile = true
+
+[[files]]
 file = "mods/aeronautics-structures.pw.toml"
 hash = "2a8b9014e2a03441eb25964c9ee6e8f4fe531071a9387bd48905b6e159c35db0"
 metafile = true
@@ -259,6 +264,11 @@ hash = "af68f400faa4564bfaa16509dedcb2dbafb8c3a0154d6e4e0b1443bcb4c6d536"
 metafile = true
 
 [[files]]
+file = "mods/cosmonautics-planetary-expansion.pw.toml"
+hash = "ce93a49f305d6d5323469884f9eaa1d54331fedb79d9b5820d0de87e5cc3a72c"
+metafile = true
+
+[[files]]
 file = "mods/crabbers-delight.pw.toml"
 hash = "855115953ba5367522242f9548235b93c347a6ca6a0ab0737e7df233027b138d"
 metafile = true
@@ -285,7 +295,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "d3b46d63d6861f9e23a46475db79e7665779cfe99ab90de2756abfca5e325490"
+hash = "80e0ec263cbd651bf75a18732ee7b93d4290c1a5ef22584b2d74538b6d3121dd"
 metafile = true
 
 [[files]]
@@ -380,7 +390,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-cosmonautics.pw.toml"
-hash = "6f59aad6d7ec4baa81345583b5e3c82e99129e52a64905421e1ea2cd835d9538"
+hash = "23b2ec6c8eb20c4f4b77b381a3099682256f11ae6c198552dad04a40f60c40f3"
 metafile = true
 
 [[files]]
@@ -1051,6 +1061,16 @@ metafile = true
 [[files]]
 file = "mods/vista.pw.toml"
 hash = "8c080aa8007d23436d8624281485b5d9bfd82076e4eb6ce5b800f031288fee06"
+metafile = true
+
+[[files]]
+file = "mods/watermedia-binaries.pw.toml"
+hash = "a4ccff31ef64a7823469b8e72b85008eaa0e16990e800b07aefe51bbd327817e"
+metafile = true
+
+[[files]]
+file = "mods/watermedia.pw.toml"
+hash = "485889f0c6703d062cb8f5e242872e32a256ec7cc43d9cea4cd8fe4a15930b16"
 metafile = true
 
 [[files]]

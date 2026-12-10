@@ -1,0 +1,13 @@
+name = "Ae2 Sable Wireless Fix"
+filename = "sableae2compat-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fa065e7a15c2f65a6096aa152b360b41a8ee38ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9331994
+project-id = 1767016
